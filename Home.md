@@ -2,7 +2,7 @@
 
 ### 4.0
 
-* PreBuild 系统移除，如有需求推荐使用 [Carthage](https://github.com/Carthage/Carthage)
+* PreBuild 系统移除，如有需求推荐使用 [Carthage](https://github.com/Carthage/Carthage) 或 [pod package](https://github.com/CocoaPods/cocoapods-packager)。
 
 ### 3.5
 
