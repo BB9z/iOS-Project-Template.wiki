@@ -7,10 +7,12 @@
 
 ### 4.0
 
+* 交互式自动 bootstrap 脚本；
 * 移除 git submodule，简化项目配置；
 * CocoaPods 使用 CDN 仓库；
 * PreBuild 系统移除，如有需求推荐使用 [Carthage](https://github.com/Carthage/Carthage) 或 [pod package](https://github.com/CocoaPods/cocoapods-packager)；
 * 依赖更新：
+  * RFAPI v2；
   * RFDelegateChain 从新的源导入。
 * 组件更新：
   * Date+App，增加 TimeStamp 时间戳类型；
