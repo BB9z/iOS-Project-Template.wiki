@@ -9,7 +9,6 @@
 
 * 交互式自动 bootstrap 脚本；
 * 移除 git submodule，简化项目配置；
-* CocoaPods 使用 CDN 仓库；
 * PreBuild 系统移除，如有需求推荐使用 [Carthage](https://github.com/Carthage/Carthage) 或 [pod package](https://github.com/CocoaPods/cocoapods-packager)；
 * 项目配置更新，Swift 5，macCatalyst；
 * 依赖更新：
