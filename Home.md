@@ -10,6 +10,8 @@
 
 ### 4.1
 
+* MBFormSelectButton 支持 generics，在 Swift 中使用需修改声明；
+* 颜色管理全面转用 asset catalog 管理，旧的颜色分类被移除；
 * 代码组件、UI 素材的组织有调整。
 
 ### 4.0
