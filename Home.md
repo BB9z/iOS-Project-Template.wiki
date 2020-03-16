@@ -10,7 +10,7 @@
 
 ### 4.1
 
-* MBFormSelectButton 支持 generics，在 Swift 中使用需修改声明；
+* MBCollectionView 得到了完善，更接近 MBTableView。底部刷新采用安全的实现，不自动加载，需要在 IB 中自定义 section footer；MBFormSelectButton 支持 generics，在 Swift 中使用需修改声明；
 * 颜色管理全面转用 asset catalog 管理，旧的颜色分类被移除；
 * 代码组件、UI 素材的组织有调整。
 
