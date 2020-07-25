@@ -32,6 +32,11 @@
 这里只列举更新会影响使用，涉及兼容性的变更，并提供升级建议。
 更新的细节见 [Releases](https://github.com/BB9z/iOS-Project-Template/releases)。
 
+### 4.2
+
+* MBENVFlag 类型进行了调整，便于 Swift 中使用，现在是 OptionSet，可直接进行扩展，旧的地方全部需要调整；
+* ZY 前缀的组件全部改为 MB；
+
 ### 4.1
 
 * API 用 Swift 重写了，`APIURLAssetsBase` 常量去掉了，有需要重新定义即可，`APIErrorDomain` 更名为 `API.errorDomain`，图片加载的扩展去掉了，可直接用 SDWebImage 或 ZYImageView；
