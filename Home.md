@@ -39,9 +39,13 @@
 
 ### 5.0
 
+* Xcode 需求提升为 12+；
 * 除个别例外，业务主要模块均改写为 Swift；
-* MBENVFlag 类型进行了调整，便于 Swift 中使用，现在是 OptionSet，可直接进行扩展，旧的地方全部需要调整；
+* MBENVFlag 类型进行了调整，便于 Swift 中使用，现在是 OptionSet，可直接进行扩展，旧的地方全部需要调整；Objective-C 代码不能访问新的标志位，需重写或写死；
+* 导航 URL 跳转 Swift 重写后，`AppNavigationJump()` 需替换为 `NavigationController.jump(url:context:）`；pageURL 的隐式声明不再支持，需要的页面现在必须用 `AppPageURL` 显式声明；
 * ZY 前缀的组件全部改为 MB；
+* 一些不常用或过时的组件被移除；
+* 颜色素材 Color 命名空间去除。
 
 ### 4.1
 
