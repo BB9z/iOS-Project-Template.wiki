@@ -1,5 +1,8 @@
 # 关于本模版
 
+[![CI](https://github.com/BB9z/iOS-Project-Template/workflows/CI/badge.svg)](https://github.com/BB9z/iOS-Project-Template/actions?query=workflow%3ACI)
+[![Demos](https://github.com/BB9z/iOS-Project-Template/workflows/Demos/badge.svg)](https://github.com/BB9z/iOS-Project-Template/actions?query=workflow%3ADemos)
+
 强烈推荐优先阅读[[使用指南]]中的框架介绍部分和[[演示注解]]。
 
 ## 历史
@@ -32,15 +35,22 @@
 
 ## 版本变迁
 
-只要我还在做 iOS 开发，模版会保持维护的，但对于外部使用者，跟随升级不太容易。推荐的做法是用支持目录比较的工具，手动、挑有用的应用更新，我对旧项目就是这么做的。
+只要我还在做 iOS 开发，模版会保持维护的，但对于外部使用者，跟随升级不太容易。推荐的做法是用支持目录比较的工具，手动、挑有用的部分进行更新，我对旧项目就是这么做的。
 
-这里只列举更新会影响使用，涉及兼容性的变更，并提供升级建议。
-更新的细节见 [Releases](https://github.com/BB9z/iOS-Project-Template/releases)。
+更新的细节可看提交记录，每条日志我尽量写清楚。下面只列更新会影响使用，涉及兼容性的变更，并提供升级建议。另外 demo 分支可以看到版本更新做迁移的实例。
+
+### 6.0
+
+* newFromStoryboard() 方法改为 Swift 实现，所有需要用的 vc 必须显示声明符合 StroryboardCreation 协议并设置 storyboardID；
+* 通过 InterfaceBuilder 设置 UIViewController 样式的 IBInspectable 属性名全部去除 rf 前缀。
 
 ### 5.0
 
 * Xcode 需求提升为 12+；
 * 除个别例外，业务主要模块均改写为 Swift；
+* MBCollectionView，底部刷新的加载方式变了，之前是定义在外部 xib 中，现在推荐在 Storyboard 中启用 setcion footer 将 footer 作为刷新指示器，supplementary view 的定制有更完善的 API 支持；
+* MBCollectionView，不再设置 delegate 为自身；
+* Xcode 12 IBDesignable 终于稳定可用了，涉及 UIEdgeInsets 的 IBInspectable 属性进行了重命名，影响到 MBButton、MBControlGroup、MBTextField；
 * MBENVFlag 类型进行了调整，便于 Swift 中使用，现在是 OptionSet，可直接进行扩展，旧的地方全部需要调整；Objective-C 代码不能访问新的标志位，需重写或写死；
 * 导航 URL 跳转 Swift 重写后，`AppNavigationJump()` 需替换为 `NavigationController.jump(url:context:）`；pageURL 的隐式声明不再支持，需要的页面现在必须用 `AppPageURL` 显式声明；
 * ZY 前缀的组件全部改为 MB；
