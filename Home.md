@@ -41,8 +41,12 @@
 
 ### 6.0
 
-* newFromStoryboard() 方法改为 Swift 实现，所有需要用的 vc 必须显示声明符合 StroryboardCreation 协议并设置 storyboardID；
-* 通过 InterfaceBuilder 设置 UIViewController 样式的 IBInspectable 属性名全部去除 rf 前缀。
+* newFromStoryboard() 方法改为 Swift 实现，所有需要用的 vc 必须显示声明符合 `StoryboardCreation` 协议并设置 storyboardID；
+* `APIErrorDomain` 更名为 `API.errorDomain`；
+* 一些错误的 complation 拼写被修正为 completion；
+* MBFormFieldVerifyControl 的 invaild 属性、方法因修正更名；
+* 通过 InterfaceBuilder 设置 UIViewController 样式的 IBInspectable 属性名全部去除 rf 前缀；
+* ViewController 朝向控制升级，字段名和取值都变了。
 
 ### 5.0
 
