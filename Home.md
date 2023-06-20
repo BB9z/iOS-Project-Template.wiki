@@ -39,6 +39,19 @@
 
 更新的细节可看提交记录，每条日志我尽量写清楚。下面只列更新会影响使用，涉及兼容性的变更，并提供升级建议。另外 demo 分支可以看到版本更新做迁移的实例。
 
+### Latest
+
+* HasItem、`ThrowExceptionToPause()` 移入独立的包，需显式引入，用法没有变化；
+* `AppEnv` 被 Swift 重写后的 `AppCondition` 替代，定义方式、方法均有调整；
+* `MBBuildConfiguration` 宏定义移除，新增 Swift 中的 `ALPHA` 作为替代；
+* UserDefaults 存储定义升级为 Swift 写法，需要重写定义；
+* 旧脚本系统重写替换，脚本目录名从 `Scripts` 更名为 `ci_scripts`；
+* 一些更名：
+  - `NSAccountDefaults` 变为 `AccountDefaults`；
+  - StoryboardCreation `identifierInStroyboard` => `identifierInStoryboard`；
+  - `MBHightlightTintImageView` => `MBHighlightTintImageView`，属性 `hightlightTintColor` => `highlightTintColor`；
+  - `ListStateView`，属性 `stautsLabel` => `statesLabel`；
+
 ### 6.0
 
 * newFromStoryboard() 方法改为 Swift 实现，所有需要用的 vc 必须显示声明符合 `StoryboardCreation` 协议并设置 storyboardID；
