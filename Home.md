@@ -45,6 +45,7 @@
 * `AppEnv` 被 Swift 重写后的 `AppCondition` 替代，定义方式、方法均有调整；
 * `MBBuildConfiguration` 宏定义移除，新增 Swift 中的 `ALPHA` 作为替代；
 * UserDefaults 存储定义升级为 Swift 写法，需要重写定义；
+* `debugCommands()` 定义方式变化，需要导入 Debugger 包、声明 vc 符合 DebugActionSource、方法更名为 `debugActionItems`；
 * 旧脚本系统重写替换，脚本目录名从 `Scripts` 更名为 `ci_scripts`；
 * 一些更名：
   - `NSAccountDefaults` 变为 `AccountDefaults`；
