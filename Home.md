@@ -43,6 +43,7 @@
 
 * HasItem、`ThrowExceptionToPause()` 移入独立的包，需显式引入，用法没有变化；
 * `AppEnv` 被 Swift 重写后的 `AppCondition` 替代，定义方式、方法均有调整；
+* `MBControlGroup` 被 Swift 重写后的 `MBGroupSelectionControl` 替代，`selectIndex` 属性变为 `selectedIndex`，不再具有任何布局能力；
 * 账户系统重做，`MBUser` 从实体变为 `IAAccount` 界面，`AccountManager` 负责管理；
 * `MBBuildConfiguration` 宏定义移除，新增 Swift 中的 `ALPHA` 作为替代；
 * UserDefaults 存储定义升级为 Swift 写法，需要重写定义；
